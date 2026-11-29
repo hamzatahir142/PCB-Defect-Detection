@@ -18,7 +18,7 @@ st.write("Upload a PCB image to detect manufacturing defects using YOLOv8.")
 # Load trained model
 @st.cache_resource
 def load_model():
-    return YOLO("best.pt")
+    return YOLO("models/YOLOv8s_640/best.pt")
 
 try:
     model = load_model()
